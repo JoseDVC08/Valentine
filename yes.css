@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #fff0f6, #ffe6f0);
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 20px;
+  width: min(520px, 92vw);
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 18px;
+  opacity: 0.85;
+}
+
+.link {
+  display: inline-block;
+  background: #ff4d88;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 14px;
+  text-decoration: none;
+}
